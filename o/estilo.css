@@ -1,0 +1,160 @@
+body{
+	width: 100%;
+	height: 100%;
+	background: grey;
+	justify-content: center;
+	align-content: center;
+	display: flex;
+}
+.container{
+	flex-wrap:wrap ;
+	display: flex;
+	width: 250px;
+	height:570px;
+	background: black;
+	border-radius: 10px;
+}
+.logo{
+	font-family: sans-serif, serif;
+	width: 125px;
+	height: 100px;
+	background: white;
+	border-radius: 10px;
+}
+.menu{
+	width: 125px;
+	height: 100px;
+	background: #ffbf66;
+	border-radius: 10px;
+	color: #995900;
+
+}
+.titulochama{
+	position: relative;
+	border-radius: 5px;
+	width: 250px;
+	height: 50px;
+	background: #ff9500;
+	overflow: hidden;
+}
+
+.bann{
+	color: white;
+	width: 250px;
+	height: 60px;
+	border-radius: 5px;
+	background: #955900 ;
+	
+}
+.sobrenos{
+	color: white;
+	width: 250px;
+	min-height: 250px;
+	border-radius: 5px;
+	background: #ff9500;
+	font-size: 15.5px;
+	padding: 20px;
+	box-sizing: border-box;
+	font-family: "Bebas Neue", serif ;
+}
+.form{
+	color: #b57a26;
+	width: 125px;
+	height: 40px;
+	border-radius: 5px;
+	background: #ffbf66;
+}
+.cur{
+	color: #ffbf66;
+	width: 125px;
+	height: 40px;
+	border-radius: 5px;
+	background: #b57a26;
+}
+.rodap{
+	color: #ffbf66;
+	font-size: 10px;
+	width: 250px;
+	height: 30px;
+	border-radius: 5px;
+	background: #995900;
+}
+
+.form,.logo,.menu,.titulochama,.bann,.cur,.rodap{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	font-family: "Bebas Neue", sans-serif;
+}
+
+.titulo-form {
+    text-align: center;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 10px;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+/
+.formulario label {
+    margin-top: 8px;
+    margin-bottom: 3px;
+    font-size: 16px;
+    font-family: "Bebas Neue", sans-serif;
+    text-align: left; 
+}
+
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario input[type="number"] {
+    width: 100%;
+    padding: 6px 8px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+
+.subtitulo {
+    margin-top: 12px;
+    font-size: 18px;
+    color: white;
+    font-family: "Bebas Neue", sans-serif;
+    text-align: left;
+}
+
+
+.formulario label input[type="checkbox"] {
+    margin-right: 6px;
+}
+.container2{
+	flex-wrap:wrap ;
+	display: flex;
+	width: 250px;
+	height:700px;
+	background: black;
+	border-radius: 10px;
+}
+.container3{
+	flex-wrap: wrap;
+	display: flex;
+	width: 250px;
+	height:570px;
+	background: black;
+	border-radius: 10px;
+}
+
+
+
+
+
+
